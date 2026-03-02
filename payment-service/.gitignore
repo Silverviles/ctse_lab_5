@@ -1,0 +1,14 @@
+# Payment Service gitignore (Python + Flask)
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+.env
+.DS_Store
+

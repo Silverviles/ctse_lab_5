@@ -1,0 +1,31 @@
+# Root gitignore for Microservices Lab (Option B)
+
+# Node / JavaScript
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Go
+bin/
+*.exe
+
+# Logs
+logs/
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Docker artifacts
+*.pid
+

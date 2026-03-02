@@ -1,0 +1,10 @@
+# Item Service gitignore (Node.js + Express)
+
+node_modules/
+npm-debug.log*
+dist/
+coverage/
+
+.DS_Store
+.env
+

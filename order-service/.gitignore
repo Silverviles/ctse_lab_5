@@ -1,0 +1,10 @@
+# Order Service gitignore (Go + Gin)
+
+bin/
+*.exe
+*.test
+coverage.out
+
+.DS_Store
+.env
+
